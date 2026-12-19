@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><title>Luxe Resort</title>
+<meta name="claude:search" content="Luxe Resort is a sample resort website with rooms, experiences and contact sections, plus a demo booking and management portal.">
+<link rel="stylesheet" href="style.css"><link rel="icon" type="image/png" href="images/favicon.png"></head><body>
+<div id="site" data-view="home">
+<div id="home" class="view">
+<nav>
+<b><span class="mark" role="img" aria-label="Luxe Resort logo"></span>LUXE RESORT</b>
+<a href="#about">About</a><a href="#rooms">Stay</a><a href="#experiences">Experiences</a><a href="#contact">Contact</a><a class="cta" href="#login">Login</a>
+</nav>
+
+<header class="hero">
+<div>
+<span class="eyebrow"><span class="l1">Luxe</span><span class="l2">Resort &amp; Spa</span></span>
+<h1>Where calm meets luxury</h1>
+<p>Wake up to open skies, stroll through palm gardens and unwind in a place designed for slow, beautiful days.</p>
+<div class="btns"><a class="btn gold" href="#rooms">Book Your Stay</a><a class="btn ghost" href="#experiences">Our Experiences</a></div>
+</div>
+</header>
+<section class="sec" id="about">
+<h2>Where Every Stay Feels Special</h2>
+<p class="lead">Luxe Resort is a peaceful retreat made for families, couples and travellers who want to slow down. Wake up to green views, spend your day by the pool and end your evening with a relaxed dinner under the open sky.</p>
+<p class="lead">Our rooms and suites are designed for comfort, with soft beds, free Wi-Fi, daily housekeeping and room service at any hour. Fresh food, a calming spa and a warm, helpful team make sure you are looked after from check-in to check-out.</p>
+<p class="lead">Planning a celebration? Our banquet hall and gardens are ready for weddings, receptions, birthdays and business gatherings, big or small.</p>
+<div class="chips"><span>Free Wi-Fi</span><span>Poolside Lounge</span><span>Spa &amp; Wellness</span><span>Fine Dining</span><span>Banquet Hall</span><span>Garden Venues</span><span>24×7 Service</span></div>
+</section>
+
+<section class="sec" id="rooms">
+<h2>Rooms &amp; Suites</h2>
+<p class="lead">Pick a room to see its photos, facilities and book it.</p>
+<div class="cards">
+<div data-room="standard" tabindex="0" role="link" aria-label="Standard Room, view details"><div class="ph"><img src="images/room-standard.jpg" alt="Standard room with a double bed and warm lighting"><span class="tag">₹2,000 / night</span></div><section><h3>Standard Room</h3><p>A cosy room with soft lighting, AC and free Wi-Fi.</p><span class="more">View details &rarr;</span></section></div>
+<div data-room="deluxe" tabindex="0" role="link" aria-label="Deluxe Room, view details"><div class="ph"><img src="images/room-deluxe.jpg" alt="Deluxe room with a bed and a private balcony"><span class="tag">₹3,500 / night</span></div><section><h3>Deluxe Room</h3><p>More space, a private balcony and green views.</p><span class="more">View details &rarr;</span></section></div>
+<div data-room="suite" tabindex="0" role="link" aria-label="Luxury Suite, view details"><div class="ph"><img src="images/room-suite.jpg" alt="Luxury suite with a glass wall facing the garden"><span class="tag">₹6,000 / night</span></div><section><h3>Luxury Suite</h3><p>A separate lounge and premium amenities.</p><span class="more">View details &rarr;</span></section></div>
+</div>
+</section>
+<section class="sec" id="experiences">
+<h2>Experiences</h2>
+<div class="cards">
+<div><div class="ph"><img src="images/experience-swimming-pool.jpg" alt="Infinity pool at sunset with palm trees"></div><section><h3>Swimming Pool</h3><p>Relax by the water from morning to sunset.</p></section></div>
+<div><div class="ph"><img src="images/experience-dining.jpg" alt="Elegant restaurant interior with set tables"></div><section><h3>Dining</h3><p>Local and international dishes served fresh.</p></section></div>
+<div><div class="ph"><img src="images/experience-spa-wellness.jpg" alt="Spa room with two massage beds and a bath"></div><section><h3>Spa &amp; Wellness</h3><p>Massages and quiet time to recharge.</p></section></div>
+</div>
+<h3 class="bq-h">Banquet Hall</h3>
+<div class="bq" tabindex="0" aria-label="Banquet Hall photos">
+<img src="images/banquet-1.jpg" alt="Banquet hall with crystal chandeliers and dining tables">
+<img src="images/banquet-2.jpg" alt="Banquet hall with a hanging light ceiling and golden sculpture">
+</div>
+<h3 class="bq-h">Garden</h3>
+<div class="bq" tabindex="0" aria-label="Garden photos">
+<img src="images/garden-1.jpg" alt="Evening garden lawn with mandap and dining tables">
+<img src="images/garden-2.jpg" alt="Garden decorated for a wedding with canopies and carpets">
+</div>
+
+
+</section>
+<section class="sec" id="contact">
+<h2>Contact Us</h2>
+<div class="contact">
+<div><small>Address</small><span>Palm Avenue, Resort Road<br>Goa 403001, India</span></div>
+<div><small>Phone</small><span>+91 98765 43210</span></div>
+<div><small>Email</small><span>stay@luxe-resort.example</span></div>
+<div><small>Location</small><span><a href="https://example.com/map" target="_blank" rel="noopener">&#128205; View on map</a></span></div>
+<div><small>Instagram</small><span><a href="https://example.com/instagram" target="_blank" rel="noopener">@luxe.resort.demo</a></span></div>
+</div>
+
+<p class="times">Check-in 2 PM · Check-out 11 AM</p>
+</section>
+<footer><span class="mark" role="img" aria-label="Luxe Resort logo"></span><br>LUXE RESORT · Stay. Relax. Return.<br>Demo project: all details are sample and online bookings are not real.</footer>
+</div>
+
+<div id="loginPage" class="view">
+<div class="pbar"><a class="back" href="#home">&larr; Back to home</a></div>
+<div class="lp">
+<div class="lbrand"><span class="mark" role="img" aria-label="Luxe Resort logo"></span>LUXE RESORT</div>
+<p>Login to the resort portal as a guest, staff member or admin.</p>
+<form class="glass-card" id="loginForm" style="width:min(340px,86vw);padding:28px"><h2>Login</h2>
+<div class="roles"><button type="button" class="on" data-role="Guest" aria-pressed="true">Guest</button><button type="button" data-role="Staff" aria-pressed="false">Staff</button><button type="button" data-role="Admin" aria-pressed="false">Admin</button></div>
+<input type="hidden" id="role" value="Guest">
+<select id="lrole" hidden aria-label="Your job role"><option value="">Select your role</option></select>
+<input id="name" placeholder="Your name" required><input id="tid" placeholder="Ticket ID (from your booking)" autocomplete="off"><p id="lerr" role="alert" style="color:#ff8a80;font-size:13px;margin:0 0 10px"></p><button class="btn-primary" id="loginBtn">Login as Guest</button><p style="font-size:12px">Demo portal. No password needed.</p></form>
+<p class="hint">Want to stay with us? <a href="#rooms">Browse our rooms</a></p>
+</div>
+</div>
+
+<div id="roomPage" class="view">
+<div class="pbar"><a class="back" href="#rooms">&larr; Back to rooms</a><span class="pbrand"><span class="mark"></span><span>LUXE RESORT</span></span></div>
+<div class="rp-wrap">
+<div class="rp-top">
+<div class="rp-img"><img id="rpImg" alt=""></div>
+<div class="rp-info">
+<span class="rp-eye" id="rpEye"></span>
+<h1 id="rpTitle"></h1>
+<p class="rp-price"><b id="rpPrice"></b> / night <small>(taxes extra)</small></p>
+<p class="rp-desc" id="rpDesc"></p>
+<div class="rp-facts" id="rpFacts"></div>
+</div>
+</div>
+<h2 class="rp-h">Room Facilities</h2>
+<div class="rp-groups" id="rpGroups"></div>
+<h2 class="rp-h">Good to Know</h2>
+<div class="rp-know"><ul>
+<li>Check-in from 2 PM, check-out by 11 AM</li>
+<li>Free cancellation up to 24 hours before check-in (sample policy)</li>
+<li>Rates are per room per night and taxes are not included</li>
+<li>This is a demo project, so no real payment or booking is made</li>
+</ul></div>
+</div>
+<div class="sbar"><div><small>From</small><b id="sbPrice"></b> <span>/ night</span></div><a class="btn gold" id="sbBook" href="#rooms">Book Your Room</a></div>
+</div>
+
+<div id="bookPage" class="view">
+<div class="pbar"><a class="back" id="bkBack" href="#rooms">&larr; Back to room</a><span class="pbrand"><span class="mark"></span><span>LUXE RESORT</span></span></div>
+<div class="bk-wrap">
+<h1 id="bkH">Book Your Room</h1>
+<div class="bk-grid" id="bkGrid">
+<form id="bookForm" novalidate>
+<label>Full name<input id="bkName" autocomplete="name" placeholder="Your full name"></label>
+<div class="bk-row">
+<label>Phone<input id="bkPhone" type="tel" autocomplete="tel" placeholder="10-digit mobile number"></label>
+<label>Email (optional)<input id="bkEmail" type="email" autocomplete="email" placeholder="you@example.com"></label>
+</div>
+<div class="bk-row">
+<label>Check-in<input id="bkIn" type="date"></label>
+<label>Check-out<input id="bkOut" type="date"></label>
+</div>
+<label>Adults<select id="bkGuests"></select></label>
+<label>Children<select id="bkKids"></select></label>
+<label>Special requests (optional)<textarea id="bkNote" placeholder="Late check-in, extra bed, anything else"></textarea></label>
+<label>Number of rooms<select id="bkRooms"></select></label>
+<p id="bkNeed" aria-live="polite" style="margin:0 0 14px;padding:12px;border-radius:10px;background:#fff3d1;color:#3d2e05;font-weight:700"></p>
+<div class="bk-err" id="bkErr" role="alert"></div>
+<button class="btn gold" type="submit">Confirm Booking</button>
+</form>
+<aside class="bk-sum">
+<img id="bkImg" alt="">
+<div>
+<h3 id="bkRoom"></h3>
+<p id="bkRate"></p>
+<div class="bk-line"><span>Stay</span><b id="bkNights">-</b></div>
+<div class="bk-line tot"><span>Total</span><b id="bkTotal">-</b></div>
+</div>
+</aside>
+</div>
+<div class="bk-done" id="bkDone" hidden>
+<div class="bk-ok">&#10003;</div>
+<h2>Booking Confirmed</h2>
+<p id="bkMsg"></p>
+<div class="bk-tid" id="bkTid"></div>
+<div class="bk-det" id="bkDet"></div>
+<div class="bk-btns" id="bkLinks" style="margin-bottom:10px"></div>
+<p style="font-size:12px;color:#7a7f8a;margin:0 0 18px">Email and SMS open your own app with the ticket ready to send.</p>
+<div class="bk-btns"><a class="btn gold" href="#home">Back to home</a><a class="btn ghost" href="#login">Guest login</a></div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="app" class="dashboard-body"><nav class="sidebar"><div class="logo">Luxe Resort</div><ul id="menu"></ul></nav><main class="main-content"><header class="topbar"><h2 id="title"></h2><button class="btn-logout" onclick="logout()">Logout</button></header><section class="content" id="view"></section></main></div><script src="script.js"></script>
+</body></html>
